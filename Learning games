@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fun Free Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🧠 Fun Free Learning</h1>
+    <nav>
+      <ul>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro">
+      <h2>Learning is Fun!</h2>
+      <p>Explore free, fun, and educational games for kids — no subscriptions, ever.</p>
+    </section>
+
+    <section id="games">
+      <h2>🎮 Learning Games</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Math Match</h3>
+          <p>Practice addition & subtraction</p>
+          <a href="games/math-match.html">Play Now</a>
+        </div>
+        <div class="card">
+          <h3>Spelling Bee</h3>
+          <p>Spell common words</p>
+          <a href="games/spelling.html">Play Now</a>
+        </div>
+        <div class="card">
+          <h3>Shape Sorter</h3>
+          <p>Learn shapes & colors</p>
+          <a href="games/shapes.html">Play Now</a>
+        </div>
+        <!-- Add more game cards here -->
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About This Site</h2>
+      <p>
+        Fun Free Learning is a project to make quality learning games available to kids without ads, logins, or fees. All games are built with love and designed to boost early math, reading, and logic skills.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <textarea placeholder="Your message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Fun Free Learning. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Thanks for reaching out!");
+    });
+  </script>
+</body>
+</html>
